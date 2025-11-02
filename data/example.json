@@ -1,0 +1,8 @@
+{
+  "title": "More example data",
+  "items": [
+    { "id": 1, "name": "Alpha" },
+    { "id": 2, "name": "Beta" },
+    { "id": 3, "name": "Gamma" }
+  ]
+}
