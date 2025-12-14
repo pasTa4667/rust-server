@@ -3,6 +3,7 @@ use std::net::SocketAddr;
 use crate::{endpoints::registered_routes, server::Server};
 
 mod endpoints;
+mod proxy;
 mod server;
 
 #[tokio::main]
